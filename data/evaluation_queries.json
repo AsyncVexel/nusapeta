@@ -1,0 +1,69 @@
+[
+  {
+    "query": "kopi wifi belajar",
+    "origin": [
+      -7.7714,
+      110.3775
+    ],
+    "relevant_ids": [
+      "U-MDN-01",
+      "U-JKT-01",
+      "U-BDG-01",
+      "U-YGY-01",
+      "U-PTK-01"
+    ]
+  },
+  {
+    "query": "batik tulis pewarna alami",
+    "origin": [
+      -7.7714,
+      110.3775
+    ],
+    "relevant_ids": [
+      "U-YGY-02"
+    ]
+  },
+  {
+    "query": "cetak poster jilid skripsi",
+    "origin": [
+      -6.1944,
+      106.8795
+    ],
+    "relevant_ids": [
+      "U-JKT-02",
+      "U-SMD-01"
+    ]
+  },
+  {
+    "query": "noken rajut papua",
+    "origin": [
+      -2.5724,
+      140.6473
+    ],
+    "relevant_ids": [
+      "U-JPR-01"
+    ]
+  },
+  {
+    "query": "rendang bumbu minang",
+    "origin": [
+      -0.9144,
+      100.4587
+    ],
+    "relevant_ids": [
+      "U-PDG-01"
+    ]
+  },
+  {
+    "query": "riset teknik informatika",
+    "origin": [
+      -6.8915,
+      107.6107
+    ],
+    "relevant_ids": [
+      "K-BDG-01",
+      "K-YGY-01",
+      "K-SBY-01"
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "run_utc": "2026-11-30T13:16:50.912684+00:00",
+  "url": "http://127.0.0.1:8501",
+  "browser": "Playwright Chromium",
+  "https_errors_ignored_for_sandbox": true,
+  "checks": [
+    {
+      "name": "Muat awal & Leaflet",
+      "status": "PASS",
+      "detail": "HTTP 200, metrik 36/24/12/12, cluster terlihat, tinggi iframe 440 px."
+    },
+    {
+      "name": "Filter kota",
+      "status": "PASS",
+      "detail": "Bandung menghasilkan 3 titik dan 3 marker individual."
+    },
+    {
+      "name": "Klik marker & popup",
+      "status": "PASS",
+      "detail": "Marker kampus memperbarui detail; klik kembali membuka popup kampus."
+    },
+    {
+      "name": "Rekomendasi relevan",
+      "status": "PASS",
+      "detail": "Kueri batik menempatkan Batik Reka (Demo) pada peringkat pertama."
+    },
+    {
+      "name": "Kueri tidak dikenal",
+      "status": "PASS",
+      "detail": "Pesan tanpa kecocokan ditampilkan; tidak ada rekomendasi palsu."
+    },
+    {
+      "name": "Unduh CSV & GeoJSON",
+      "status": "PASS",
+      "detail": "Kedua unduhan dapat diparse, masing-masing 36 titik; GeoJSON lon-lat."
+    },
+    {
+      "name": "Unggah valid",
+      "status": "PASS",
+      "detail": "Template mengganti dataset sesi menjadi 2 titik."
+    },
+    {
+      "name": "Teks berbahaya dinetralkan",
+      "status": "PASS",
+      "detail": "HTML dan interpolasi template literal Folium ditampilkan sebagai teks; payload tidak dijalankan."
+    },
+    {
+      "name": "Unggah invalid",
+      "status": "PASS",
+      "detail": "Latitude 110 ditolak dengan pesan jelas, bukan crash atau penghapusan baris diam-diam."
+    },
+    {
+      "name": "Pemulihan setelah error",
+      "status": "PASS",
+      "detail": "Kembali ke Data contoh menampilkan 36 titik tanpa exception Streamlit."
+    },
+    {
+      "name": "Viewport mobile",
+      "status": "PASS",
+      "detail": "390×844: judul dan metrik tersedia, tidak ada overflow horizontal dokumen."
+    }
+  ],
+  "passed": 11,
+  "javascript_errors": [],
+  "scope": "Basemap lokal. Tidak menguji ketersediaan tile OSM, routing eksternal, pengguna serentak, atau deployment Cloud."
+}

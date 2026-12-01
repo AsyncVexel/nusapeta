@@ -1,0 +1,64 @@
+/* Semua aset visual lokal; tidak memakai Google Fonts atau ikon CDN. */
+:root { --forest:#245C44; --ink:#223D30; --muted:#7A897D; --line:#DDE5DA; }
+html,body,[class*="css"] {font-family: Inter, "Segoe UI", Arial, sans-serif;}
+.stApp {background:#F8FAF6;}
+[data-testid="stHeader"] {background:#F8FAF6E8;}
+[data-testid="stMainBlockContainer"] {max-width:1440px;padding:4rem 2.5rem 2rem;}
+/* Lebar asli Streamlit dipertahankan agar animasi sidebar mobile tepat. */
+[data-testid="stSidebar"] {background:#EDF2E9;border-right:1px solid #DCE5D7;}
+[data-testid="stSidebarContent"] {padding:0 18px;}
+[data-testid="stSidebar"] [data-testid="stSidebarUserContent"] {padding:8px 0 2rem;}
+[data-testid="stSidebar"] .stCaption {font-size:11px;}
+h1,h2,h3 {letter-spacing:-.035em;color:var(--ink);}
+h3 {font-size:1.25rem!important;font-weight:650!important;}
+[data-testid="stMetric"] {background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 21px;}
+[data-testid="stMetricLabel"] {color:#6C7F6F;font-size:12px;}
+[data-testid="stMetricValue"] {font-size:31px;font-weight:600;letter-spacing:-1px;}
+[data-testid="stMetricDelta"] {font-size:11px;}
+.stTabs [data-baseweb="tab-list"] {gap:28px;border-bottom:1px solid var(--line);margin-top:12px;margin-bottom:18px;}
+.stTabs [data-baseweb="tab"] {height:44px;font-size:13px;padding:0 0 10px;}
+.stTabs [aria-selected="true"] {color:var(--forest);font-weight:700;}
+.stTabs [data-baseweb="tab-highlight"] {background:var(--forest);height:2px;}
+[data-testid="stTextInput"] input {font-size:13px;}
+[data-baseweb="select"] {font-size:13px;}
+.stButton > button,.stDownloadButton > button,.stLinkButton > a {border-radius:8px;font-size:12px;min-height:39px;font-weight:500;}
+[data-testid="stVerticalBlockBorderWrapper"] > div {border-color:var(--line)!important;border-radius:14px!important;}
+[data-testid="stAlert"] {border-radius:10px;font-size:13px;}
+[data-testid="stCaptionContainer"] {color:#718273;font-size:11px;line-height:1.6;}
+[data-testid="stCustomComponentV1"] iframe {border:1px solid #DCE5D9;border-radius:13px;}
+.brand {display:flex;gap:9px;align-items:center;margin-bottom:8px;}
+.brand-symbol {display:flex;flex-shrink:0;width:33px;height:33px;align-items:center;justify-content:center;background:#245C44;color:#F3F7E9;border-radius:9px;font-size:23px;font-weight:700;}
+.brand-name {font-size:27px;letter-spacing:-1.3px;color:#245C44;font-weight:750;}
+.brand-name span {color:#BF8248;}
+.brand-sub {font-size:9px;letter-spacing:2px;color:#77906E;margin:0 0 33px 43px;}
+.sidebar-eyebrow {font-size:10px;letter-spacing:1.8px;color:#71856C;font-weight:650;margin-top:21px;margin-bottom:9px;}
+.sidebar-footer {border-top:1px solid #D6E1D0;padding-top:16px;margin-top:24px;font-size:11px;color:#70856C;line-height:1.7;}
+.topline {display:flex;justify-content:space-between;align-items:center;margin:4px 0 24px;}
+.eyebrow {font-size:10px;font-weight:650;letter-spacing:2px;color:#69806B;}
+.chip {display:inline-block;background:#EDF3E7;border:1px solid #D9E5D1;color:#58754E;padding:6px 10px;border-radius:25px;font-size:10px;letter-spacing:.5px;}
+.hero {display:flex;justify-content:space-between;align-items:center;margin:0 0 25px;gap:20px;}
+.hero h1 {font-size:46px;line-height:1.13;letter-spacing:-2px;font-weight:650;margin:0 0 13px;padding:0;}
+.hero h1 em {font-style:normal;color:#69875C;}
+.hero p {font-size:13px;line-height:1.8;color:#738270;margin:0;max-width:490px;}
+.hero-art {width:155px;min-width:155px;height:145px;opacity:.9;margin-right:22px;}
+.section-label {font-size:10px;letter-spacing:1.6px;color:#809078;font-weight:650;margin-bottom:5px;}
+.section-title {font-size:21px;font-weight:650;color:#2B4433;letter-spacing:-.7px;margin:0 0 7px;}
+.map-key {display:flex;gap:19px;font-size:11px;color:#6B7C6E;align-items:center;margin:0 0 13px;}
+.dot {width:8px;height:8px;display:inline-block;border-radius:50%;margin-right:6px;background:#27644C;}
+.dot.orange {background:#CF7A3D;}
+.detail-type {font-size:10px;letter-spacing:1.3px;color:#6B7D65;font-weight:650;margin-top:15px;}
+.detail-title {font-size:25px;line-height:1.2;letter-spacing:-.9px;font-weight:650;color:#233C2C;margin:10px 0;}
+.detail-city {font-size:12px;color:#758573;margin-bottom:18px;}
+.detail-description {font-size:13px;line-height:1.85;color:#627360;margin-bottom:19px;}
+.detail-stat {border-top:1px solid #E3EADF;display:flex;justify-content:space-between;gap:10px;padding:14px 0;color:#3D5840;font-size:12px;}
+.detail-stat span {color:#809079;font-size:11px;}
+.data-status {display:inline-block;padding:4px 8px;background:#F6EFE2;color:#9B773C;border-radius:5px;font-size:10px;margin-bottom:12px;}
+.hint-box {background:#EBF1E4;padding:17px 20px;border-radius:10px;border-left:3px solid #95AC7A;font-size:12px;color:#627354;line-height:1.7;margin-top:8px;}
+.rank-number {font-size:12px;color:#6B895B;font-weight:700;letter-spacing:1px;}
+.rank-title {font-size:19px;font-weight:650;letter-spacing:-.5px;color:#294632;margin:8px 0;line-height:1.35;}
+.rank-sub {font-size:11px;color:#809078;margin-bottom:13px;}
+.rank-copy {font-size:12px;line-height:1.7;color:#63765F;min-height:65px;}
+.rank-score {font-size:30px;color:#245C44;letter-spacing:-1px;font-weight:600;margin:12px 0 2px;}
+.rank-label {font-size:10px;color:#819177;}
+.page-footer {border-top:1px solid #DDE5D7;padding-top:20px;margin-top:35px;display:flex;justify-content:space-between;gap:10px;font-size:10px;letter-spacing:.4px;color:#8B9985;}
+@media (max-width:900px){[data-testid="stMainBlockContainer"]{padding:4rem 1.2rem 2rem}.hero h1{font-size:36px}.hero-art{display:none}.stTabs [data-baseweb="tab-list"]{gap:16px}.hero p{font-size:12px}.chip{font-size:9px}}

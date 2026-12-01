@@ -1,0 +1,117 @@
+{
+  "run_utc": "2026-11-30T13:15:00.068684+00:00",
+  "python": "3.11.2",
+  "n_queries": 6,
+  "text_weight": 0.75,
+  "top_k": 3,
+  "hit_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "caveat": "Kueri dan label buatan penyusun berdasarkan data sintetis yang sama. Ini sanity check tanpa holdout, bukan akurasi umum atau validasi pengguna.",
+  "cases": [
+    {
+      "query": "kopi wifi belajar",
+      "origin": [
+        -7.7714,
+        110.3775
+      ],
+      "relevant_ids": [
+        "U-MDN-01",
+        "U-JKT-01",
+        "U-BDG-01",
+        "U-YGY-01",
+        "U-PTK-01"
+      ],
+      "predicted_top3": [
+        "U-YGY-01",
+        "U-PTK-01",
+        "U-MDN-01"
+      ],
+      "hit_at_3": 1,
+      "reciprocal_rank_at_3": 1.0
+    },
+    {
+      "query": "batik tulis pewarna alami",
+      "origin": [
+        -7.7714,
+        110.3775
+      ],
+      "relevant_ids": [
+        "U-YGY-02"
+      ],
+      "predicted_top3": [
+        "U-YGY-02"
+      ],
+      "hit_at_3": 1,
+      "reciprocal_rank_at_3": 1.0
+    },
+    {
+      "query": "cetak poster jilid skripsi",
+      "origin": [
+        -6.1944,
+        106.8795
+      ],
+      "relevant_ids": [
+        "U-JKT-02",
+        "U-SMD-01"
+      ],
+      "predicted_top3": [
+        "U-JKT-02",
+        "U-SMD-01"
+      ],
+      "hit_at_3": 1,
+      "reciprocal_rank_at_3": 1.0
+    },
+    {
+      "query": "noken rajut papua",
+      "origin": [
+        -2.5724,
+        140.6473
+      ],
+      "relevant_ids": [
+        "U-JPR-01"
+      ],
+      "predicted_top3": [
+        "U-JPR-01",
+        "K-JPR-01",
+        "U-JPR-02"
+      ],
+      "hit_at_3": 1,
+      "reciprocal_rank_at_3": 1.0
+    },
+    {
+      "query": "rendang bumbu minang",
+      "origin": [
+        -0.9144,
+        100.4587
+      ],
+      "relevant_ids": [
+        "U-PDG-01"
+      ],
+      "predicted_top3": [
+        "U-PDG-01",
+        "U-PDG-02"
+      ],
+      "hit_at_3": 1,
+      "reciprocal_rank_at_3": 1.0
+    },
+    {
+      "query": "riset teknik informatika",
+      "origin": [
+        -6.8915,
+        107.6107
+      ],
+      "relevant_ids": [
+        "K-BDG-01",
+        "K-YGY-01",
+        "K-SBY-01"
+      ],
+      "predicted_top3": [
+        "K-BDG-01",
+        "K-SBY-01",
+        "K-YGY-01"
+      ],
+      "hit_at_3": 1,
+      "reciprocal_rank_at_3": 1.0
+    }
+  ]
+}

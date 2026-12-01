@@ -1,0 +1,12 @@
+PASS Muat awal & Leaflet
+PASS Filter kota
+PASS Klik marker & popup
+PASS Rekomendasi relevan
+PASS Kueri tidak dikenal
+PASS Unduh CSV & GeoJSON
+PASS Unggah valid
+PASS Teks berbahaya dinetralkan
+PASS Unggah invalid
+PASS Pemulihan setelah error
+PASS Viewport mobile
+11 pemeriksaan browser lulus. Bukti: docs/evidence/browser_smoke.json
